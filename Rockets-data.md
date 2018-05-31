@@ -38,11 +38,11 @@ RocketInfo rocket = oddity.Rockets.GetAbout().WithType(RocketId.FalconHeavy).Exe
 | FirstStage.ThrustSeaLevel.PoundsForce | 94000      | float? |
 | FirstStage.ThrustVacuum.Kilonewtons | 480      | float? |
 | FirstStage.ThrustVacuum.PoundsForce | 110000      | float? |
-| SecondStage.Engines     | https://en.wikipedia.org/wiki/Pad_abort_test      | string |
-| SecondStage.FuelAmountTons | https://en.wikipedia.org/wiki/Pad_abort_test      | string |
-| SecondStage.BurnTimeSeconds | https://en.wikipedia.org/wiki/Pad_abort_test      | string |
-| SecondStage.Thrust.KiloNewtons | https://en.wikipedia.org/wiki/Pad_abort_test      | string |
-| SecondStage.Thrust.PoundsForce | https://en.wikipedia.org/wiki/Pad_abort_test      | string |
+| SecondStage.Engines     | 1      | uint?|
+| SecondStage.FuelAmountTons | 90      | uint?|
+| SecondStage.BurnTimeSeconds | 397      | uint?|
+| SecondStage.Thrust.KiloNewtons | 934      | uint?|
+| SecondStage.Thrust.PoundsForce | 210000      | uint? |
 | SecondStage.Payloads.CompositeFairing.Height.Meters     | 3.5      | float? |
 | SecondStage.Payloads.CompositeFairing.Height.Feet     | 11.5      | float?|
 | SecondStage.Payloads.CompositeFairing.Diameter.Meters     | 1.5      | float?|
