@@ -16,3 +16,9 @@ List<HistoryEvent> data = oddity.Company.GetHistory().WithRange(DateTime.Now.Add
 | links.reddit        | https://www.reddit.com/r/spacex/comments/3527zv/official_video_pad_abort_test_2015/      | string |
 | links.article       | https://spaceflightnow.com/2015/04/21/dragon-pad-abort-test-set-for-early-may/      | string |
 | links.wikipedia     | https://en.wikipedia.org/wiki/Pad_abort_test      | string |
+
+**Filters:**
+ * WithRange(DateTime, DateTime)
+ * WithFlightNumber(int)
+ * Ascending()
+ * Descending()
