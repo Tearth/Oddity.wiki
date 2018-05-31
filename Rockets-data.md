@@ -5,7 +5,7 @@
 **Example usage:**
 ```csharp
 List<RocketInfo> allRockets = oddity.Rockets.GetAll().Execute();
-RocketInfo rocket = oddity.Rockets.GetAbout().WithType(RocketId.FalconHeavy).Execute();
+RocketInfo rocket = oddity.Rockets.GetAbout(RocketId.FalconHeavy).Execute();
 ```
 
 | Field               | Example value | Type |
