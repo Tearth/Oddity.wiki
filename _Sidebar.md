@@ -1,9 +1,9 @@
 **Data overview**
- * Company
- * History
- * Rockets
- * Capsules
- * Launchpads
- * Launches
- * Detailed capsules
- * Detailed cores
+ * [Company](https://github.com/Tearth/Oddity/wiki/Company-data)
+ * [History](https://github.com/Tearth/Oddity/wiki/History-data)
+ * [Rockets](https://github.com/Tearth/Oddity/wiki/Rockets-data)
+ * [Capsules](https://github.com/Tearth/Oddity/wiki/Capsules-data)
+ * [Launchpads](https://github.com/Tearth/Oddity/wiki/Launchpads-data)
+ * [Launches](https://github.com/Tearth/Oddity/wiki/Launches-data)
+ * [Detailed capsules](https://github.com/Tearth/Oddity/wiki/Detailed-capsules-data)
+ * [Detailed cores](https://github.com/Tearth/Oddity/wiki/Detailed-cores-data)
