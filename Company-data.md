@@ -1,4 +1,9 @@
-**https://api.spacexdata.com/v2/info**
+**Endpoint:** https://api.spacexdata.com/v2/info
+
+**Example usage:**
+```csharp
+CompanyInfo data = oddity.Company.GetInfo().Execute();
+```
 
 | Field               | Example value | Type |
 | --------------------|:--------------|:-----|
