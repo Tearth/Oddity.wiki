@@ -5,7 +5,7 @@
 **Example usage:**
 ```csharp
 List<CapsuleInfo> allCapsules = oddity.Capsules.GetAll().Execute();
-CapsuleInfo capsule = oddity.Capsules.GetAbout().WithType(CapsuleId.Dragon2).Execute();
+CapsuleInfo capsule = oddity.Capsules.GetAbout(CapsuleId.Dragon2).Execute();
 ```
 
 | Field               | Example value | Type |
