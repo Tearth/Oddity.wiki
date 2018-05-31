@@ -6,7 +6,7 @@
 ```csharp
 List<DetailedCapsuleInfo> allDetailedCapsules = oddity.DetailedCapsules.GetAll().Execute();
 List<DetailedCapsuleInfo> allCapsulesWithTwoLandings = oddity.DetailedCapsules.GetAll().WithLandingsCount(2).Execute();
-DetailedCapsuleInfo capsuleWithSerial = oddity.DetailedCapsules.GetAbout().WithSerial("C103").Execute();
+DetailedCapsuleInfo capsuleWithSerial = oddity.DetailedCapsules.GetAbout("C103").Execute();
 ```
 
 | Field               | Example value | Type |
