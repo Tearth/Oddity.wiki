@@ -4,9 +4,9 @@
 
 **Example usage:**
 ```csharp
-var allDetailedCores = oddity.DetailedCores.GetAll().Execute();
-var coreWithSerial = oddity.DetailedCores.GetAbout("B1042").WithSerial().Execute();
-var destroyedBlocks4 = oddity.DetailedCores.GetAll().WithBlock(4).WithStatus(DetailedCoreStatus.Destroyed).Execute();
+List<DetailedCoreInfo> allDetailedCores = oddity.DetailedCores.GetAll().Execute();
+List<DetailedCoreInfo> coreWithSerial = oddity.DetailedCores.GetAbout("B1042").WithSerial().Execute();
+DetailedCoreInfo destroyedBlocks4 = oddity.DetailedCores.GetAll().WithBlock(4).WithStatus(DetailedCoreStatus.Destroyed).Execute();
 ```
 
 | Field               | Example value | Type |
