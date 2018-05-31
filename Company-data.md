@@ -1,5 +1,7 @@
 **Endpoint:** https://api.spacexdata.com/v2/info
 
+**API wiki:** https://github.com/r-spacex/SpaceX-API/wiki/Company-Info
+
 **Example usage:**
 ```csharp
 CompanyInfo data = oddity.Company.GetInfo().Execute();
