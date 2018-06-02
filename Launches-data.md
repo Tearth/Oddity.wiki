@@ -35,6 +35,16 @@ var launchesWithFilters = oddity.Launches.GetAll().WithRange(DateTime.Now.AddYea
 | Rocket.SecondStage.Payloads.PayloadMassKilograms     | 4300 | float? |
 | Rocket.SecondStage.PayloadsPounds | 9479.9      | float? |
 | Rocket.SecondStage.Payloads.Orbit | OrbitType.PO    | OrbitType? |
+| Rocket.SecondStage.Payloads.OrbitParameters.ReferenceSystem | ReferenceSystem.Geocentric    | ReferenceSystem? |
+| Rocket.SecondStage.Payloads.OrbitParameters.Regime | OrbitRegime.LowEarth    | OrbitRegime? |
+| Rocket.SecondStage.Payloads.OrbitParameters.Longitude | 20.5    | float? |
+| Rocket.SecondStage.Payloads.OrbitParameters.SemiMajorAxisKilometers | 240000    | float? |
+| Rocket.SecondStage.Payloads.OrbitParameters.Eccentricity| 0.55   | float? |
+| Rocket.SecondStage.Payloads.OrbitParameters.PeriapsisKilometers | 200000    | float? |
+| Rocket.SecondStage.Payloads.OrbitParameters.ApoapsisKilometers | 1000    | float? |
+| Rocket.SecondStage.Payloads.OrbitParameters.InclinationDegrees | 15    | float? |
+| Rocket.SecondStage.Payloads.OrbitParameters.PeriodMinutes | 10000    | float? |
+| Rocket.SecondStage.Payloads.OrbitParameters.LifespanYears | 15    | int? |
 | Telemetry.FlightClub | https://www.flightclub.io/result?code=IRD6| string |
 | Reuse.Core | true| bool? |
 | Reuse.FirstSideCore| false | bool? |
