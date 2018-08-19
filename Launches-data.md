@@ -1,6 +1,6 @@
 **Endpoint:** https://api.spacexdata.com/v2/launches
 
-**API wiki:** https://github.com/r-spacex/SpaceX-API/wiki/Launches
+**Doc:** https://github.com/r-spacex/SpaceX-API/blob/master/docs/launches.md
 
 **Example usage:**
 ```csharp
