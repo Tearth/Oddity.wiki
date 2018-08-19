@@ -8,3 +8,5 @@
  * [Detailed capsules](https://github.com/Tearth/Oddity/wiki/Detailed-capsules-data)
  * [Detailed cores](https://github.com/Tearth/Oddity/wiki/Detailed-cores-data)
  * [Roadster](https://github.com/Tearth/Oddity/wiki/Roadster)
+
+*Some tables can be outdated - use official API documentation to get most fresh and accurate info about models.*
