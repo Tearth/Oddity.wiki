@@ -1,6 +1,6 @@
 **Endpoint:** https://api.spacexdata.com/v2/launchpads
 
-**API wiki:** https://github.com/r-spacex/SpaceX-API/wiki/Launchpad-Info
+**Doc:** https://github.com/r-spacex/SpaceX-API/blob/master/docs/launchpad.md
 
 **Example usage:**
 ```csharp
