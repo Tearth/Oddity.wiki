@@ -1,6 +1,6 @@
 **Endpoint:** https://api.spacexdata.com/v2/info/roadster
 
-**API wiki:** https://github.com/r-spacex/SpaceX-API/wiki/Company-Info
+**Doc:** https://github.com/r-spacex/SpaceX-API/blob/master/docs/roadster.md
 
 **Example usage:**
 ```csharp
