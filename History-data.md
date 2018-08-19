@@ -1,6 +1,6 @@
 **Endpoint:** https://api.spacexdata.com/v2/info/history
 
-**API wiki:** https://github.com/r-spacex/SpaceX-API/wiki/Company-Info
+**Doc:** https://github.com/r-spacex/SpaceX-API/blob/master/docs/company_info.md
 
 **Example usage:**
 ```csharp
