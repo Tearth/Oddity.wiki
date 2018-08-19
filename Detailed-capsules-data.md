@@ -1,6 +1,6 @@
 **Endpoint:** https://api.spacexdata.com/v2/parts/caps
 
-**API wiki:** https://github.com/r-spacex/SpaceX-API/wiki/Capsule-Detail
+**Doc:** https://github.com/r-spacex/SpaceX-API/blob/master/docs/capsule_detail.md
 
 **Example usage:**
 ```csharp
