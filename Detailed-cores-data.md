@@ -1,6 +1,6 @@
 **Endpoint:** https://api.spacexdata.com/v2/parts/cores
 
-**API wiki:** https://github.com/r-spacex/SpaceX-API/wiki/Core-Details
+**Doc:** https://github.com/r-spacex/SpaceX-API/blob/master/docs/core_detail.md
 
 **Example usage:**
 ```csharp
