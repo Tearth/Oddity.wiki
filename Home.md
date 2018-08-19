@@ -1,4 +1,4 @@
-# Detailed available data overview
+# Available endpoints
  * [Company](https://github.com/Tearth/Oddity/wiki/Company-data)
  * [History](https://github.com/Tearth/Oddity/wiki/History-data)
  * [Rockets](https://github.com/Tearth/Oddity/wiki/Rockets-data)
