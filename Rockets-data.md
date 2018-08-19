@@ -1,6 +1,6 @@
 **Endpoint:** https://api.spacexdata.com/v2/rockets
 
-**API wiki:** https://github.com/r-spacex/SpaceX-API/wiki/Rocket-Info
+**Doc:** https://github.com/r-spacex/SpaceX-API/blob/master/docs/rocket.md
 
 **Example usage:**
 ```csharp
